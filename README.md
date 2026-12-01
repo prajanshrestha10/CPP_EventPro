@@ -349,7 +349,7 @@ The diagram illustrates how the `Conference` class contains one `Organizer` obje
 
 **UML Diagram:**
 
-![EventPro UML Class Diagram](UML/EventPro_UML.png)
+![EventPro UML Class Diagram](UML/EventPro_UML_2.png)
 
 **PlantUML source file:** `UML/EventPro_UML.puml`
 
