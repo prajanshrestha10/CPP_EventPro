@@ -553,7 +553,11 @@ The application should be tested with normal and invalid inputs.
 | Enter an invalid menu option | Appropriate error message is displayed |
 | Display summary with no sessions | Application handles the empty session list safely |
 
-## 22. GitHub Repository and Development History
+## 22. ACCA Poster
+
+![EventPro_ACCA_Poster](ACCA_Poster/EventPro_ACCA_Poster.png)
+
+## 23. GitHub Repository and Development History
 
 The project is maintained using Git and GitHub to track development progress and changes.
 
@@ -570,17 +574,17 @@ Development is tracked through meaningful commits documenting changes such as:
 - added .cpp files and uml diagram
 - revise screenshots section in README
 
-## 23. YouTube Link
+## 24. YouTube Link
  
 [Insert your YouTube video URL here]
 
-## 24. LinkedIn Post Link
+## 25. LinkedIn Post Link
  
 [Insert your LinkedIn post URL here]
 
 ---
 
-## 25. Learning Outcomes
+## 26. Learning Outcomes
 
 Through the development of EventPro, the following concepts are demonstrated and practiced:
 
@@ -596,7 +600,7 @@ Through the development of EventPro, the following concepts are demonstrated and
 - Validating user input.
 - Documenting software using UML and GitHub.
 
-## 26. Acknowledgment
+## 27. Acknowledgment
 
 This project was developed at Concordia University Chicago under the instruction of **Dr. Victor Govindaswamy**.
 
