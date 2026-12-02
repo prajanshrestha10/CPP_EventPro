@@ -349,11 +349,7 @@ The diagram illustrates how the `Conference` class contains one `Organizer` obje
 
 **UML Diagram:**
 
-![EventPro UML Class Diagram](UML/EventPro_UML_2.png)
-
-**PlantUML source file:** `UML/EventPro_UML.puml`
-
-The PlantUML source is included in the repository so that the diagram can be updated when the class design changes.
+![EventPro UML Class Diagram](UML/EventPro_UML.png)
 
 ## 16. Project Structure
 
