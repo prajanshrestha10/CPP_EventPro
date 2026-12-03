@@ -41,7 +41,8 @@ void printMenu() {
 }
 
 int main() {
-    Conference conference(1001, "Technology Innovation Summit 2026");
+    Conference conference(1001, "Technology Innovation Summit 2026");   // statically allocated Conference object
+    // Conference* conference = new Conference(1001, "Technology Innovation Summit 2026");  // dynamically allocated Conference object
     int choice = -1;
 
     do {
@@ -78,5 +79,9 @@ int main() {
                 cout << RED << "  [!] Invalid selection. Choose a number from 0 to 11." << RESET << "\n";
         }
     } while (choice != 0);
+
+    // delete conference;
+    // conference = nullptr;
+
     return 0;
 }
