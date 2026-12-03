@@ -572,11 +572,11 @@ Development is tracked through meaningful commits documenting changes such as:
 
 ## 24. YouTube Link
  
-[Insert your YouTube video URL here]
+https://youtu.be/iJ4DJCQomWI
 
 ## 25. LinkedIn Post Link
  
-[Insert your LinkedIn post URL here]
+https://www.linkedin.com/feed/update/urn:li:activity:7534348913986686976/
 
 ---
 
